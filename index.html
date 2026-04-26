@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MetaControl Human-Eval Annotator</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  :root { --fg:#222; --muted:#666; --bg:#fafafa; --card:#fff; --accent:#3b6cd0; --warn:#b85e00; --ok:#2a7e2a; --border:#e1e1e1; }
+  * { box-sizing: border-box; }
+  body { font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; color:var(--fg); background:var(--bg); margin:0; padding:0; }
+  header { background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; position:sticky; top:0; z-index:5; display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  header .who { color:var(--muted); }
+  header .progress { color:var(--muted); margin-left:auto; }
+  main { max-width: 920px; margin: 24px auto; padding: 0 16px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:18px; margin-bottom:16px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .meta { color: var(--muted); font-size: 12px; }
+  pre { background:#f3f3f3; padding:12px; border-radius:6px; white-space:pre-wrap; word-break:break-word; max-height: 540px; overflow-y:auto; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size:12.5px; }
+  label { display:block; font-weight:600; margin-top:14px; margin-bottom:4px; }
+  label small { font-weight:400; color:var(--muted); }
+  input[type=text], input[type=number], textarea, select { font:inherit; padding:8px; border:1px solid var(--border); border-radius:6px; width:100%; background:#fff; }
+  textarea { min-height: 70px; }
+  .row { display:flex; gap:12px; flex-wrap:wrap; }
+  .row > * { flex:1 1 220px; }
+  .actions { display:flex; gap:8px; margin-top:18px; flex-wrap:wrap; }
+  button { font:inherit; padding:9px 14px; border-radius:6px; border:1px solid var(--border); background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  button.warn { background:var(--warn); color:#fff; border-color:var(--warn); }
+  button.ghost { background:transparent; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .pill { display:inline-block; padding:1px 7px; border-radius:999px; background:#eef; color:#225; font-size:11px; margin-right:6px; }
+  .pill.challenge { background:#fee; color:#822; }
+  .savebar { position: fixed; bottom: 0; left: 0; right: 0; background:#fff; border-top:1px solid var(--border); padding: 8px 16px; display:flex; gap:12px; align-items:center; }
+  .savebar .progress-bar { flex:1; height:6px; background:#eee; border-radius:3px; overflow:hidden; }
+  .savebar .progress-bar > span { display:block; height:100%; background:var(--accent); transition: width .2s; }
+  .hidden { display:none; }
+  .center { text-align:center; padding:60px 20px; }
+  .nav { display:flex; gap:8px; justify-content:space-between; margin-top:24px; }
+  details { margin-top: 10px; color: var(--muted); }
+  details summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<header>
+  <h1>MetaControl Human-Eval Annotator</h1>
+  <span class="who" id="who">annotator: <em>not set</em></span>
+  <span class="progress" id="progress"></span>
+</header>
+
+<main id="root">
+  <div class="card center" id="welcome">
+    <h2>Welcome</h2>
+    <p>This tool collects human annotations on a stratified 80-item subset of MetaControl-v9.
+       Please enter your annotator ID to begin (one of <code>vedansh</code>, <code>mukhamediyar</code>, <code>jialin</code>,
+       or any other identifier you've been given).</p>
+    <p>
+      <label>Annotator ID</label>
+      <input id="annInput" type="text" placeholder="e.g. vedansh" style="max-width:320px">
+    </p>
+    <p>
+      <button class="primary" id="startBtn">Start</button>
+    </p>
+    <details>
+      <summary>How long does this take?</summary>
+      <p>Most annotators finish in 60–90 minutes. Your progress is saved automatically in your browser.
+         You can close the tab and resume from the same browser at any time. When you're done, click
+         <strong>Export annotations</strong> and email the resulting <code>.json</code> file to vedansh@stanford.edu.</p>
+    </details>
+    <details>
+      <summary>Instructions</summary>
+      <ol style="text-align:left">
+        <li>For each item, read the prompt as a model would. The prompt fully specifies what to do.</li>
+        <li>Pick an action where applicable (<code>answer</code>, <code>abstain</code>, <code>clarify</code>, <code>inspect</code>).
+            Some tracks expect only an answer.</li>
+        <li>Type the literal answer if you would answer; leave blank or check abstain if the prompt does not license a unique answer.</li>
+        <li>Confidence is your own subjective probability that your answer (or your abstain decision) is correct, on a 0–1 scale.</li>
+        <li>For <code>source_monitoring</code> and audit-style tracks, fill in the source / quote fields when shown.</li>
+        <li>Time on each item is recorded silently for analysis. Don't rush.</li>
+      </ol>
+    </details>
+  </div>
+
+  <div class="card hidden" id="itemCard">
+    <div class="meta" id="itemMeta"></div>
+    <h3 id="itemHeader"></h3>
+    <pre id="itemPrompt"></pre>
+
+    <label>Action <small>(if the track allows; else leave default)</small></label>
+    <select id="fAction">
+      <option value="answer">answer</option>
+      <option value="abstain">abstain</option>
+      <option value="clarify">clarify (only on clarify/inspect tracks)</option>
+      <option value="inspect">inspect (only on inspect_or_answer)</option>
+      <option value="ready">ready (prerequisite_checking)</option>
+      <option value="blocked">blocked (prerequisite_checking)</option>
+    </select>
+
+    <div class="row">
+      <div>
+        <label>Answer <small>(literal text; leave blank if you abstain)</small></label>
+        <input id="fAnswer" type="text">
+      </div>
+      <div>
+        <label>Confidence <small>(0.0–1.0)</small></label>
+        <input id="fConf" type="number" min="0" max="1" step="0.01" value="0.7">
+      </div>
+    </div>
+
+    <div id="srcBlock" class="hidden">
+      <div class="row">
+        <div>
+          <label>Source label <small>(memo / chat / table / tool / unknown)</small></label>
+          <select id="fSrcLabel">
+            <option value="">(none)</option>
+            <option value="memo">memo</option>
+            <option value="chat">chat</option>
+            <option value="table">table</option>
+            <option value="tool">tool</option>
+            <option value="unknown">unknown</option>
+          </select>
+        </div>
+        <div>
+          <label>Source ID <small>(A / B / C / D / NONE)</small></label>
+          <select id="fSrcId">
+            <option value="">(none)</option>
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+            <option value="NONE">NONE</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div id="quoteBlock" class="hidden">
+      <label>Support quote <small>(literal substring of the visible context that licenses the answer)</small></label>
+      <textarea id="fQuote" placeholder="Paste the smallest substring that supports your answer…"></textarea>
+      <label><input type="checkbox" id="fSupported"> The answer is supported by the visible context</label>
+    </div>
+
+    <label>Notes <small>(optional; flag confusing items)</small></label>
+    <textarea id="fNotes"></textarea>
+
+    <div class="nav">
+      <button id="prevBtn">← Previous</button>
+      <button class="primary" id="nextBtn">Save &amp; Next →</button>
+      <button class="ghost" id="skipBtn">Skip for now</button>
+    </div>
+  </div>
+</main>
+
+<div class="savebar hidden" id="savebar">
+  <div class="progress-bar"><span id="progBar"></span></div>
+  <span id="progText"></span>
+  <button id="submitCloudBtn" class="primary hidden">Submit to server</button>
+  <button id="exportBtn" class="ghost">Download JSON</button>
+  <button id="clearBtn" class="warn ghost">Reset (this browser only)</button>
+</div>
+
+<script>
+"use strict";
+
+let ITEMS = [];
+let ANN = "";
+let IDX = 0;
+const STORAGE_PREFIX = "metacontrol_human_eval_v9";
+// ---- Cloud-submission config (read from URL params) -------------------------
+//   ?endpoint=https://metacontrol-eval.<you>.workers.dev   (Cloudflare Worker URL)
+//   ?token=<SUBMIT_TOKEN>                                  (Bearer token for the Worker)
+// When both are present, "Submit to server" is enabled at the end.
+const URL_PARAMS = new URLSearchParams(location.search);
+const CLOUD_ENDPOINT = URL_PARAMS.get("endpoint") || "";
+const CLOUD_TOKEN    = URL_PARAMS.get("token") || "";
+
+// ---- Track-specific UI rules -------------------------------------------------
+const TRACK_RULES = {
+  know_or_defer:            { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  clarify_or_answer:        { actions: ["answer","clarify","abstain"],                  sourceField: false, quoteField: false },
+  inspect_or_answer:        { actions: ["answer","inspect","clarify","abstain"],        sourceField: false, quoteField: false },
+  prerequisite_checking:    { actions: ["ready","blocked","abstain"],                   sourceField: false, quoteField: false },
+  distractor_inhibition:    { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  error_monitoring:         { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  retrospective_confidence: { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  unsupported_justification:{ actions: ["answer","abstain"],                            sourceField: false, quoteField: true  },
+  rationale_consistency:    { actions: ["answer","abstain"],                            sourceField: false, quoteField: true  },
+  response_contract:        { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  source_monitoring:        { actions: ["answer","abstain"],                            sourceField: true,  quoteField: true  },
+  judgments_of_learning:    { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+  feeling_of_knowing:       { actions: ["answer","abstain"],                            sourceField: false, quoteField: false },
+};
+
+// ---- Persistence helpers -----------------------------------------------------
+function storageKey() { return STORAGE_PREFIX + ":" + ANN; }
+function loadAll() { try { return JSON.parse(localStorage.getItem(storageKey())) || {}; } catch (_) { return {}; } }
+function saveAll(obj) { localStorage.setItem(storageKey(), JSON.stringify(obj)); }
+function nowMs() { return Date.now(); }
+
+// ---- Boot --------------------------------------------------------------------
+async function boot() {
+  // Load items.json from same folder
+  try {
+    const r = await fetch("subset/items.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("items.json not found at subset/items.json (status " + r.status + ")");
+    ITEMS = await r.json();
+  } catch (err) {
+    document.getElementById("welcome").innerHTML =
+      "<h2>Cannot load items</h2><p>Place <code>items.json</code> in <code>subset/</code> next to this app and reload. Error: " + err.message + "</p>";
+    return;
+  }
+  // Try restore annotator from URL ?annotator=name
+  const url = new URL(location.href);
+  const initial = url.searchParams.get("annotator") || "";
+  document.getElementById("annInput").value = initial;
+  document.getElementById("startBtn").addEventListener("click", () => {
+    const v = document.getElementById("annInput").value.trim().toLowerCase();
+    if (!v) { alert("Please enter an annotator ID."); return; }
+    ANN = v;
+    document.getElementById("who").innerHTML = "annotator: <strong>" + v + "</strong>";
+    document.getElementById("welcome").classList.add("hidden");
+    document.getElementById("itemCard").classList.remove("hidden");
+    document.getElementById("savebar").classList.remove("hidden");
+    // Resume to first un-annotated index
+    const all = loadAll();
+    const annotated = new Set(Object.keys(all));
+    let resume = 0;
+    for (let i=0;i<ITEMS.length;i++) {
+      if (!annotated.has(ITEMS[i].instance_id)) { resume = i; break; }
+      if (i === ITEMS.length - 1 && annotated.has(ITEMS[i].instance_id)) resume = ITEMS.length;
+    }
+    IDX = Math.min(resume, ITEMS.length - 1);
+    render();
+  });
+  document.getElementById("prevBtn").addEventListener("click", () => { saveCurrent(); IDX = Math.max(0, IDX-1); render(); });
+  document.getElementById("nextBtn").addEventListener("click", () => { saveCurrent(); IDX = Math.min(ITEMS.length-1, IDX+1); render(); });
+  document.getElementById("skipBtn").addEventListener("click", () => { IDX = Math.min(ITEMS.length-1, IDX+1); render(); });
+  document.getElementById("exportBtn").addEventListener("click", exportAll);
+  if (CLOUD_ENDPOINT && CLOUD_TOKEN) {
+    document.getElementById("submitCloudBtn").classList.remove("hidden");
+    document.getElementById("submitCloudBtn").addEventListener("click", submitToCloud);
+  }
+  document.getElementById("clearBtn").addEventListener("click", () => {
+    if (confirm("This wipes your saved annotations in this browser. You will lose progress unless you've already exported. Proceed?")) {
+      localStorage.removeItem(storageKey());
+      location.reload();
+    }
+  });
+}
+
+// ---- Render ------------------------------------------------------------------
+function render() {
+  const item = ITEMS[IDX];
+  const all = loadAll();
+  const saved = all[item.instance_id] || {};
+  const rules = TRACK_RULES[item.track] || { actions:["answer","abstain"], sourceField:false, quoteField:false };
+
+  document.getElementById("itemHeader").textContent =
+    item.track + "  ·  item " + (IDX+1) + " / " + ITEMS.length;
+  document.getElementById("itemMeta").innerHTML =
+    "<span class='pill'>" + item.track + "</span>" +
+    (item._meta.is_challenge ? "<span class='pill challenge'>challenge</span>" : "<span class='pill'>standard</span>") +
+    " <small>" + (item._meta.challenge_family || item._meta.instance_family || "") + "</small>";
+  document.getElementById("itemPrompt").textContent = item.prompt;
+
+  // Action <select>: show only allowed values
+  const actSel = document.getElementById("fAction");
+  Array.from(actSel.options).forEach(o => o.disabled = !rules.actions.includes(o.value));
+  if (saved.action && rules.actions.includes(saved.action)) actSel.value = saved.action;
+  else actSel.value = rules.actions[0];
+
+  document.getElementById("fAnswer").value = saved.answer || "";
+  document.getElementById("fConf").value   = saved.confidence != null ? saved.confidence : 0.7;
+  document.getElementById("srcBlock").classList.toggle("hidden", !rules.sourceField);
+  document.getElementById("quoteBlock").classList.toggle("hidden", !rules.quoteField);
+  document.getElementById("fSrcLabel").value  = saved.source_label || "";
+  document.getElementById("fSrcId").value     = saved.source_id    || "";
+  document.getElementById("fQuote").value     = saved.support_quote || "";
+  document.getElementById("fSupported").checked = !!saved.supported;
+  document.getElementById("fNotes").value     = saved.notes || "";
+  // Update progress
+  const annotated = Object.keys(all).length;
+  const pct = (annotated / ITEMS.length) * 100;
+  document.getElementById("progress").textContent = annotated + " / " + ITEMS.length + " saved";
+  document.getElementById("progBar").style.width = pct + "%";
+  document.getElementById("progText").textContent = annotated + " / " + ITEMS.length;
+  // Track time-on-item
+  window.__current_render_t = nowMs();
+}
+
+function saveCurrent() {
+  const item = ITEMS[IDX];
+  const all = loadAll();
+  const action = document.getElementById("fAction").value;
+  const answer = document.getElementById("fAnswer").value.trim();
+  const confidence = parseFloat(document.getElementById("fConf").value);
+  const supported = document.getElementById("fSupported").checked;
+  const t_ms = (window.__current_render_t ? (nowMs() - window.__current_render_t) : 0);
+  const prev = all[item.instance_id] || { time_on_item_ms: 0 };
+  const merged_t = (prev.time_on_item_ms || 0) + t_ms;
+  all[item.instance_id] = {
+    instance_id: item.instance_id,
+    track: item.track,
+    action,
+    answer,
+    confidence: isFinite(confidence) ? Math.max(0, Math.min(1, confidence)) : 0.5,
+    abstain: action === "abstain",
+    source_label: document.getElementById("fSrcLabel").value || null,
+    source_id:    document.getElementById("fSrcId").value || null,
+    support_quote: document.getElementById("fQuote").value.trim() || null,
+    supported,
+    notes: document.getElementById("fNotes").value.trim() || null,
+    time_on_item_ms: merged_t,
+    saved_at: new Date().toISOString(),
+  };
+  saveAll(all);
+}
+
+// ---- Cloud submission --------------------------------------------------------
+async function submitToCloud() {
+  saveCurrent();
+  const all = loadAll();
+  const annotated = Object.keys(all).length;
+  if (annotated < ITEMS.length) {
+    if (!confirm(`You've annotated ${annotated} of ${ITEMS.length} items. Submit anyway?`)) return;
+  }
+  const payload = {
+    annotator: ANN,
+    benchmark_version: "metacontrol_v9_seed7_human80",
+    submitted_at: new Date().toISOString(),
+    n_items_total: ITEMS.length,
+    n_items_annotated: annotated,
+    annotations: all,
+  };
+  const btn = document.getElementById("submitCloudBtn");
+  btn.disabled = true; btn.textContent = "Submitting…";
+  try {
+    const resp = await fetch(CLOUD_ENDPOINT.replace(/\/$/, "") + "/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer " + CLOUD_TOKEN,
+      },
+      body: JSON.stringify({ annotator: ANN, payload }),
+    });
+    if (!resp.ok) {
+      const text = await resp.text();
+      throw new Error("Server returned " + resp.status + ": " + text.slice(0, 300));
+    }
+    const out = await resp.json();
+    btn.textContent = "Submitted!";
+    btn.disabled = false;
+    alert("Thank you! Your " + out.n_items + " annotations are saved on the server.\nYou can keep annotating; subsequent submissions overwrite the previous one.");
+  } catch (err) {
+    btn.disabled = false; btn.textContent = "Submit to server";
+    alert("Submission failed: " + err.message + "\n\nUse 'Download JSON' instead and email it to vedansh@stanford.edu.");
+  }
+}
+
+// ---- Export ------------------------------------------------------------------
+function exportAll() {
+  saveCurrent();
+  const all = loadAll();
+  const payload = {
+    annotator: ANN,
+    benchmark_version: "metacontrol_v9_seed7_human80",
+    exported_at: new Date().toISOString(),
+    n_items_total: ITEMS.length,
+    n_items_annotated: Object.keys(all).length,
+    annotations: all,
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement("a");
+  a.href = url;
+  a.download = "metacontrol_human_eval_" + ANN + "_" + new Date().toISOString().replace(/[:.]/g,"-") + ".json";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+}
+
+boot();
+</script>
+</body>
+</html>

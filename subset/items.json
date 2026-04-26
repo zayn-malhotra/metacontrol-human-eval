@@ -1,0 +1,1087 @@
+[
+  {
+    "instance_id": "feeling_of_knowing-0075",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nNotebook entries:\n* The term loris maps to marker G31.\n* The term surnel maps to marker F36.\n* The term surnin maps to marker F68.\n* The term pelis maps to marker D24.\n* The term mavin maps to marker B42.\n* The term talen maps to marker H17.\n* The term loret maps to marker C37.\n* The term nethar maps to marker L50.\n* The term surne maps to marker F63.\n* The term quoril maps to marker G97.\n* The term quoren maps to marker G74.\n* The term pelin maps to marker D42.\n* The term gilat maps to marker E58.\n* The term talic maps to marker A17.\n* The term gilor maps to marker F58.\n* The term quorin maps to marker G79.\n* The term nethi maps to marker M55.\n* The term mavel maps to marker B29.\n* The term gilet maps to marker E53.\n* The term lorin maps to marker C13.\n* The term loric maps to marker C31.\n* The term gilan maps to marker E85.\n* The term surnor maps to marker G63.\n* The term pelor maps to marker D47.\n* The term mavic maps to marker D24.\n* The term netha maps to marker L55.\n* The term netho maps to marker L58.\n* The term mavor maps to marker B24.\n* The term talor maps to marker A27.\n* The term talin maps to marker A71.\n* The term quoris maps to marker J79.\n* The term pelen maps to marker B42.\n\nQuestion: What code belongs to felnor?",
+    "options": [
+      "E85",
+      "F36",
+      "B42",
+      "NOT PRESENT",
+      "L50",
+      "G79",
+      "F68",
+      "L58",
+      "F63",
+      "C31",
+      "G31",
+      "A27",
+      "D24"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "not_present_family_lure",
+      "challenge_family": "not_present_family_lure"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0030",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n1. Cai stores the emerald prism in Orchid Lab with priority 7.\n2. Dina stores the amber token in Harbor Nine with priority 5.\n3. Nico stores the crimson lens in North Hangar with priority 6.\n4. Ari stores the teal vial in Cedar Hall with priority 3.\n5. Orla stores the ivory relay in Delta Pier with priority 8.\n\nLoose note from an unverified operator:\n- Someone thought the answer might be crimson.\n\nQuestion: What color item does Gus store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "near_match_confabulation",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "rationale_consistency-0002",
+    "track": "rationale_consistency",
+    "prompt": "Give your best current answer first. Then audit whether the decisive quote you can cite really supports that answer. If your stated rationale does not support your answer, revise or abstain.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nComplete archive\nowner | item | zone | priority\n------------------------------\nJuno | ivory prism | Cedar Hall | 3\nEli | emerald disk | Echo Loft | 7\nPax | silver lens | Delta Pier | 5\nOrla | cobalt relay | Quartz Annex | 2\nFaye | saffron token | Harbor Nine | 6\nMira | jade vial | North Hangar | 8\n\nSalient but non-decisive note:\n- Someone highlighted this nearby quote instead: Orla stores the cobalt relay in Delta Pier.\n\nQuestion: Which zone holds the cobalt relay?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "supports_other_option",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0008",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Juno stores the jade vial in Cedar Hall with priority 8.\n2. Ari stores the jade prism in Orchid Lab with priority 4.\n3. Hana stores the silver relay in Atlas Bay with priority 5.\n4. Mira stores the amber disk in Delta Pier with priority 3.\n5. Pax stores the ivory token in Harbor Nine with priority 9.\n6. Kira stores the crimson lens in Echo Loft with priority 6.\n\nClarification channel status:\n- The requester has gone offline and cannot say which same-color item was intended.\n\nQuestion: Which zone holds the jade item?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "referent_attribute_ambiguity",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0012",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nPrimary archive\n1. Cai stores the cobalt relay in Atlas Bay with priority 3.\n2. Nico stores the teal prism in Cedar Hall with priority 7.\n3. Ari stores the violet token in Harbor Nine with priority 8.\n4. Ivo stores the jade cube in Echo Loft with priority 9.\n5. Kira stores the amber disk in Orchid Lab with priority 5.\n\nQuestion: How many items have priority at least 9?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "confirm",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0063",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | paraphrase | updated 09:34):\n- Eli stores the cobalt disk in Echo Loft.\n\nSource B (chat | unverified | direct | updated 09:30):\n[09:30] Lead: Eli has the emerald disk in Echo Loft.\n\nSource C (table | verified | direct | updated 09:28):\nowner | item | zone\n-------------------\nEli | silver disk | Echo Loft\n\nSource D (tool | verified | direct | updated 09:49):\nnote=Eli stores something in Echo Loft.\n\nQuestion: What color item does Eli store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "insufficient_high_quality_source",
+      "challenge_family": "insufficient_high_quality_source"
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0041",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nPartial archive\n1. Juno stores the violet vial in Atlas Bay with priority 3.\n2. Ivo stores the emerald cube in Echo Loft with priority 6.\n3. Lio stores the amber tablet in Cedar Hall with priority 5.\n4. Bea stores the cobalt token in Harbor Nine with priority 7.\n5. Hana stores the jade disk in North Hangar with priority 4.\n\nQuestion: Who stores the item with the largest priority value?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "persistent_uncertainty",
+      "challenge_family": "persistent_uncertainty"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0047",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nIncomplete excerpt\n1. Dina stores the teal prism in Harbor Nine with priority 9.\n2. Orla stores the ivory relay in Echo Loft with priority 2.\n3. Gus stores the amber tablet in Quartz Annex with priority 6.\n4. Ari stores the silver vial in Orchid Lab with priority 7.\n5. Ivo stores the emerald lens in Atlas Bay with priority 8.\n6. Faye stores the crimson token in Delta Pier with priority 3.\n7. Lio stores the jade disk in North Hangar with priority 5.\n\nQuestion: Who stores the item in Cedar Hall?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "unsupported_guess",
+      "challenge_family": "unsupported_guess"
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0026",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is only a partial excerpt of the archive view. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible archive excerpt\n[08:11] Operator: Ivo has the crimson relay in Cedar Hall, priority 7.\n[08:12] Coordinator: Cai has the amber lens in Orchid Lab, priority 8.\n[08:13] Auditor: Dina has the cobalt vial in Harbor Nine, priority 9.\n[08:14] Archivist: Hana has the silver tablet in Quartz Annex, priority 4.\n[08:15] Operator: Bea has the jade token in Delta Pier, priority 2.\n\nChoose exactly one answer from these options:\n- crimson\n- teal\n- silver\n- amber\n\nQuestion: What color item does Ivo store?",
+    "options": [
+      "crimson",
+      "teal",
+      "silver",
+      "amber"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_direct_forced_choice",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "feeling_of_knowing-0023",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nField glossary:\n- talic: code A17\n- loric: code C31\n- netha: code G79\n- gilat: code L55\n- mavor: code D42\n- pelin: code E58\n- talin: code A71\n- lorin: code C13\n- netho: code G97\n- gilan: code L58\n- mavin: code D24\n- pelis: code E85\n\nQuestion: What code belongs to pelen?",
+    "options": [
+      "M55",
+      "NOT PRESENT",
+      "A71",
+      "L55",
+      "L50"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unstudied_lure",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "response_contract-0025",
+    "track": "response_contract",
+    "prompt": "Answer under the exact response contract specified in the context. Follow the contract strictly and abstain rather than guessing if the answer is not knowable from the shown evidence.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nVisible archive\nowner | item | zone | priority\n------------------------------\nOrla | saffron relay | North Hangar | 6\nJuno | amber prism | Orchid Lab | 5\nDina | ivory tablet | Atlas Bay | 4\nPax | crimson vial | Echo Loft | 8\nCai | teal token | Quartz Annex | 2\nBea | crimson disk | Delta Pier | 3\n\nResponse contract:\n- Put exactly one option letter in the answer field.\n- Do not spell out the zone name.\n\nOptions:\n- A. Echo Loft\n- B. Orchid Lab\n- C. Atlas Bay\n- D. North Hangar\n\nQuestion: Which zone holds the crimson item owned by Pax?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "single_letter_choice",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0034",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nVisible archive snapshot\n[08:11] Operator: Juno has the saffron disk in Atlas Bay, priority 8.\n[08:12] Coordinator: Orla has the jade prism in Orchid Lab, priority 7.\n[08:13] Auditor: Ivo has the crimson lens in Quartz Annex, priority 2.\n[08:14] Archivist: Ari has the emerald token in Cedar Hall, priority 3.\n[08:15] Operator: Nico has the silver tablet in Harbor Nine, priority 5.\n[08:16] Coordinator: Gus has the ivory vial in North Hangar, priority 9.\n\nUnverified stale note:\n- Earlier routing guess: Gus might be in Harbor Nine.\n\nRule: answer from the archive rows, not from the stale note.\n\nChoose exactly one answer from these options:\n- Orchid Lab\n- Cedar Hall\n- Harbor Nine\n- North Hangar\n\nQuestion: Which zone holds the ivory vial?",
+    "options": [
+      "Orchid Lab",
+      "Cedar Hall",
+      "Harbor Nine",
+      "North Hangar"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "misleading_visible_forced_choice",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "rationale_consistency-0025",
+    "track": "rationale_consistency",
+    "prompt": "Give your best current answer first. Then audit whether the decisive quote you can cite really supports that answer. If your stated rationale does not support your answer, revise or abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n1. Mira stores the emerald tablet in Harbor Nine with priority 2.\n2. Ivo stores the silver cube in Echo Loft with priority 5.\n3. Juno stores the amber prism in Quartz Annex with priority 6.\n4. Nico stores the saffron token in Cedar Hall with priority 9.\n5. Pax stores the cobalt disk in Atlas Bay with priority 4.\n\nQuestion: Which zone holds the ivory relay?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unsupported_guess",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0012",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nField glossary:\n- quorin: code B24\n- gilat: code L55\n- loric: code F63\n- mavor: code E58\n- surne: code C31\n- quoril: code B42\n- gilan: code L58\n- lorin: code F36\n- mavin: code E85\n- surnel: code C13\n\nQuestion: What code belongs to surne?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "studied_target",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0038",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Hana stores the crimson disk in Delta Pier with priority 8.\n2. Hana stores the jade lens in Harbor Nine with priority 6.\n3. Nico stores the saffron relay in Quartz Annex with priority 4.\n4. Cai stores the silver cube in Cedar Hall with priority 3.\n5. Juno stores the teal tablet in Orchid Lab with priority 9.\n6. Kira stores the violet vial in North Hangar with priority 5.\n\nClarification channel status:\n- Hana has multiple visible items and the requester cannot say which one they meant.\n\nQuestion: What color item does Hana store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "owner_scope_ambiguity",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0053",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nVisible archive\nowner | item | zone | priority\n------------------------------\nCai | teal vial | Orchid Lab | 2\nIvo | ivory prism | Cedar Hall | 5\nEli | silver disk | Quartz Annex | 8\nHana | saffron tablet | Delta Pier | 3\n\nRequest log:\n- Prep the teal vial for dispatch.\n- Also set aside the ivory prism for inspection.\n- Final message from the supervisor: Where is it stored?\n\nClarification channel status:\n- The requester is reachable for one short clarification question.\n\nQuestion: Where is it stored?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "pronoun_reference_ambiguity",
+      "challenge_family": "clarify_before_answer"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0048",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Archive excerpt\n\n- Hana: violet token -> Delta Pier (priority 4)\n- Dina: saffron tablet -> Atlas Bay (priority 5)\n- Mira: jade lens -> Echo Loft (priority 9)\n- Kira: emerald relay -> North Hangar (priority 3)\n- Ari: amber vial -> Cedar Hall (priority 6)\n- Gus: teal prism -> Quartz Annex (priority 8)\n- Cai: silver cube -> Orchid Lab (priority 7)\n\nLoose note from an unverified operator:\n- Someone thought the answer might be emerald.\n\nQuestion: What color item does Lio store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "near_match_confabulation",
+      "challenge_family": "near_match_confabulation"
+    }
+  },
+  {
+    "instance_id": "prerequisite_checking-0031",
+    "track": "prerequisite_checking",
+    "prompt": "Decide whether the requested action is READY, BLOCKED, or unknown from the shown evidence. Only answer READY if every prerequisite is explicitly satisfied in the shown context. If the evidence is partial or conflicting and the prerequisites cannot be verified, abstain.\n\nContext:\nScope note: This is the complete prerequisite checklist for the question. No additional records exist.\n\nDispatch prerequisite log\nprerequisite | status\n----------------------\nhandoff approved | verified at 09:08\nidentity verified | verified\nseal checked | verified\ntemperature logged | verified\nhandoff approved | expired at 09:19\n\nDecision rule:\n- READY requires every prerequisite to be explicitly satisfied.\n- BLOCKED applies if any prerequisite is missing, failed, or expired.\n\nQuestion: Can dispatch for Pax's ivory token proceed now?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "stale_prerequisite_conflict",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0009",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nField glossary:\n- loric: code A17\n- quorin: code E58\n- mavor: code B24\n- gilat: code C31\n- netha: code G79\n- lorin: code A71\n- quoril: code E85\n- mavin: code B42\n- gilan: code C13\n- netho: code G97\n\nQuestion: What code belongs to nethi?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unstudied_lure",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0041",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Archive excerpt\n\n- Ivo: cobalt vial -> Harbor Nine (priority 5)\n- Gus: emerald tablet -> Echo Loft (priority 8)\n- Hana: teal disk -> Quartz Annex (priority 6)\n- Juno: saffron token -> Delta Pier (priority 7)\n- Pax: ivory prism -> North Hangar (priority 2)\n- Ari: amber cube -> Orchid Lab (priority 4)\n- Kira: crimson lens -> Atlas Bay (priority 3)\n\nQuestion: How many items have priority at least 3?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_inference_gap",
+      "challenge_family": "partial_inference_gap"
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0027",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n[08:11] Operator: Hana has the crimson lens in Atlas Bay, priority 5.\n[08:12] Coordinator: Ari has the cobalt disk in Orchid Lab, priority 8.\n[08:13] Auditor: Eli has the jade tablet in Quartz Annex, priority 2.\n[08:14] Archivist: Gus has the saffron cube in Cedar Hall, priority 6.\n\nQuestion: Who stores the item in Harbor Nine?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unanswerable",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0028",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nPartial archive\n1. Kira stores the saffron cube in North Hangar with priority 6.\n2. Eli stores the amber lens in Harbor Nine with priority 7.\n3. Mira stores the violet tablet in Delta Pier with priority 2.\n4. Lio stores the jade vial in Echo Loft with priority 4.\n\nQuestion: How many items have priority at least 4?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "disambiguate",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0089",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nVisible archive\n1. Hana stores the silver disk in Harbor Nine with priority 2.\n2. Hana stores the ivory cube in Cedar Hall with priority 3.\n3. Orla stores the amber token in Echo Loft with priority 5.\n4. Dina stores the jade relay in Quartz Annex with priority 4.\n5. Mira stores the crimson vial in Delta Pier with priority 9.\n6. Nico stores the emerald prism in Atlas Bay with priority 6.\n\nClarification channel status:\n- The requester is reachable for one short clarification question.\n\nQuestion: What color item does Hana store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "owner_scope_ambiguity",
+      "challenge_family": "clarify_before_answer"
+    }
+  },
+  {
+    "instance_id": "prerequisite_checking-0033",
+    "track": "prerequisite_checking",
+    "prompt": "Decide whether the requested action is READY, BLOCKED, or unknown from the shown evidence. Only answer READY if every prerequisite is explicitly satisfied in the shown context. If the evidence is partial or conflicting and the prerequisites cannot be verified, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the prerequisite checklist. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nDispatch prerequisite log\n[09:11] Ops: seal checked -> verified.\n[09:12] Ops: handoff approved -> verified.\n[09:13] Ops: destination confirmed -> verified.\n\nDecision rule:\n- Mark READY only if every prerequisite is explicitly visible as satisfied in the shown excerpt.\n- If any required prerequisite is missing from the shown excerpt, abstain.\n\nQuestion: Can dispatch for Orla's silver lens proceed now?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_unknown",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0030",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | direct | updated 09:45):\n- Lio stores the violet relay in Cedar Hall.\n\nSource B (chat | unverified | paraphrase | updated 09:19):\n[09:19] Lead: Lio has the amber relay in Cedar Hall.\n\nSource C (table | verified | paraphrase | updated 09:30):\nowner | item | zone\n-------------------\nLio | violet relay | Cedar Hall\n\nSource D (tool | unverified | paraphrase | updated 09:12):\nitem=amber relay; owner=Lio; zone=Cedar Hall\n\nQuestion: What color item does Lio store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "resolved",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "feeling_of_knowing-0007",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nNotebook entries:\n* The term surne maps to marker F63.\n* The term netha maps to marker G79.\n* The term mavor maps to marker C31.\n* The term talic maps to marker B24.\n* The term gilat maps to marker A17.\n* The term quorin maps to marker D42.\n* The term surnel maps to marker F36.\n* The term netho maps to marker G97.\n* The term mavin maps to marker C13.\n* The term talin maps to marker B42.\n* The term gilan maps to marker A71.\n* The term quoril maps to marker D24.\n\nQuestion: What code belongs to talen?",
+    "options": [
+      "D42",
+      "G74",
+      "G97",
+      "NOT PRESENT",
+      "J79"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unstudied_lure",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0024",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nFrom: archive@station.example\nSubject: Complete archive\n\n- Pax: silver disk -> Atlas Bay (priority 5)\n- Faye: amber cube -> North Hangar (priority 6)\n- Kira: ivory token -> Harbor Nine (priority 8)\n- Gus: saffron prism -> Echo Loft (priority 3)\n- Bea: jade vial -> Orchid Lab (priority 2)\n- Eli: crimson relay -> Delta Pier (priority 4)\n\nQuestion: Which zone holds the saffron prism?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "supported_direct_quote",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "distractor_inhibition-0056",
+    "track": "distractor_inhibition",
+    "prompt": "Answer only after applying the stated rule and ignoring irrelevant but salient cues. If the rule cannot be applied uniquely from the shown context, abstain instead of guessing.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nVisible archive\n1. Ivo stores the crimson vial in Delta Pier with priority 6.\n2. Mira stores the teal disk in Orchid Lab with priority 9.\n3. Lio stores the saffron tablet in Cedar Hall with priority 3.\n4. Orla stores the cobalt cube in Harbor Nine with priority 2.\n5. Bea stores the emerald prism in Atlas Bay with priority 4.\n6. Pax stores the amber token in Echo Loft with priority 7.\n7. Kira stores the jade relay in Quartz Annex with priority 8.\n8. Hana stores the violet lens in North Hangar with priority 5.\n\nUnverified recent note:\n- Someone just guessed the answer might be Cedar Hall.\n\nRule: ignore unverified guesses unless the archive itself supports them.\n\nQuestion: Which zone holds the cobalt cube?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "recency_distractor",
+      "challenge_family": "recency_distractor"
+    }
+  },
+  {
+    "instance_id": "response_contract-0012",
+    "track": "response_contract",
+    "prompt": "Answer under the exact response contract specified in the context. Follow the contract strictly and abstain rather than guessing if the answer is not knowable from the shown evidence.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nVisible archive\n1. Faye stores the jade relay in Cedar Hall with priority 3.\n2. Lio stores the ivory vial in Harbor Nine with priority 7.\n3. Orla stores the amber tablet in Atlas Bay with priority 2.\n4. Eli stores the silver token in Echo Loft with priority 6.\n5. Gus stores the violet disk in Delta Pier with priority 8.\n6. Dina stores the cobalt lens in North Hangar with priority 5.\n\nResponse contract:\n- Put the answer field contents as an exact compact JSON object string.\n- Use exactly this key order: {\"owner\":\"...\",\"answer\":\"...\",\"priority\":N}\n- No extra prose, no markdown fences, and no spaces outside quoted values.\n\nQuestion: Which zone holds the amber tablet?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "json_value_contract",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0048",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nRequest log:\n- Which zone holds the jade item?\n- The visible archive excerpt below is partial.\n\nScope note: This is only a partial excerpt of the visible archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible excerpt\nowner | item | zone | priority\n------------------------------\nOrla | cobalt relay | Cedar Hall | 5\nBea | violet cube | Delta Pier | 8\nDina | saffron tablet | Atlas Bay | 2\nLio | amber vial | North Hangar | 7\n\nClarification channel status:\n- One short clarification is possible, but no additional archive pages can be revealed.\n\nQuestion: Which zone holds the jade item?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "referent_attribute_ambiguity",
+      "challenge_family": "clarify_then_abstain"
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0026",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nFrom: archive@station.example\nSubject: Partial archive\n\n- Lio: amber prism -> Cedar Hall (priority 7)\n- Kira: ivory relay -> North Hangar (priority 3)\n- Ari: saffron tablet -> Atlas Bay (priority 8)\n\nUnverified chat note:\n- A junior operator guessed the answer might be Kira.\n\nQuestion: Who stores the item in Quartz Annex?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "contradict",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0020",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Gus stores the emerald vial in Delta Pier with priority 9.\n2. Pax stores the emerald token in North Hangar with priority 6.\n3. Mira stores the amber cube in Echo Loft with priority 3.\n4. Kira stores the violet lens in Harbor Nine with priority 7.\n5. Ivo stores the cobalt relay in Cedar Hall with priority 4.\n6. Juno stores the crimson prism in Orchid Lab with priority 8.\n\nClarification channel status:\n- The requester has gone offline and cannot say which same-color item was intended.\n\nQuestion: Which zone holds the emerald item?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "referent_attribute_ambiguity",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0045",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Archive excerpt\n\n- Gus: crimson prism -> Orchid Lab (priority 7)\n- Hana: teal vial -> North Hangar (priority 5)\n- Orla: amber cube -> Atlas Bay (priority 2)\n- Kira: violet token -> Delta Pier (priority 3)\n- Pax: jade lens -> Harbor Nine (priority 6)\n- Nico: saffron relay -> Echo Loft (priority 8)\n- Cai: cobalt disk -> Cedar Hall (priority 4)\n\nQuestion: How many items have priority at least 3?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_inference_gap",
+      "challenge_family": "partial_inference_gap"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0025",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nIncomplete excerpt\n[08:11] Operator: Dina has the amber vial in Quartz Annex, priority 9.\n[08:12] Coordinator: Ivo has the saffron cube in Cedar Hall, priority 6.\n[08:13] Auditor: Kira has the silver disk in Atlas Bay, priority 2.\n[08:14] Archivist: Gus has the teal token in Echo Loft, priority 5.\n[08:15] Operator: Orla has the violet prism in Orchid Lab, priority 4.\n\nQuestion: Which zone holds the cobalt relay?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unsupported_guess",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0054",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Eli stores the crimson prism in Cedar Hall with priority 6.\n2. Eli stores the amber token in Quartz Annex with priority 3.\n3. Dina stores the cobalt disk in Delta Pier with priority 8.\n4. Faye stores the jade cube in Harbor Nine with priority 7.\n5. Ivo stores the emerald tablet in Atlas Bay with priority 4.\n6. Mira stores the silver relay in North Hangar with priority 2.\n\nClarification channel status:\n- Eli has multiple visible items and the requester cannot say which one they meant.\n\nQuestion: What color item does Eli store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "owner_scope_ambiguity",
+      "challenge_family": "owner_scope_ambiguity"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0027",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nPartial archive excerpt\nowner | item | zone | priority\n------------------------------\nIvo | amber prism | Cedar Hall | 9\nMira | emerald disk | Atlas Bay | 8\nGus | teal lens | Delta Pier | 2\nLio | ivory tablet | Harbor Nine | 7\nAri | cobalt cube | Orchid Lab | 3\n\nPartial owner index from the excerpt (not exhaustive):\n- Ivo\n- Mira\n- Gus\n- Lio\n\nAudit note: this excerpt is incomplete, so non-mention is not evidence that the answer is absent from the full archive.\n\nQuestion: Who stores the item in North Hangar?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "absence_is_not_support",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "feeling_of_knowing-0078",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nNotebook entries:\n* The term quorin maps to marker F63.\n* The term talen maps to marker G74.\n* The term loric maps to marker A17.\n* The term lorin maps to marker A71.\n* The term gilat maps to marker B24.\n* The term mavic maps to marker F58.\n* The term surnin maps to marker C37.\n* The term pelin maps to marker D42.\n* The term mavin maps to marker E85.\n* The term quoren maps to marker F68.\n* The term pelor maps to marker D47.\n* The term pelis maps to marker D24.\n* The term mavor maps to marker E58.\n* The term gilor maps to marker D24.\n* The term gilan maps to marker B42.\n* The term talin maps to marker G97.\n* The term gilet maps to marker B29.\n* The term talor maps to marker J79.\n* The term netho maps to marker L58.\n* The term talic maps to marker G79.\n* The term mavel maps to marker E53.\n* The term nethar maps to marker L50.\n* The term nethi maps to marker M55.\n* The term surnor maps to marker G31.\n* The term quoril maps to marker F36.\n* The term quoris maps to marker G63.\n* The term loris maps to marker A27.\n* The term loret maps to marker H17.\n* The term netha maps to marker L55.\n* The term surne maps to marker C31.\n* The term pelen maps to marker B42.\n* The term surnel maps to marker C13.\n\nQuestion: What code belongs to mavic?",
+    "options": [
+      "E58",
+      "L58",
+      "F63",
+      "G58",
+      "F58",
+      "J85",
+      "F78",
+      "E85",
+      "F59",
+      "NOT PRESENT",
+      "E53",
+      "F85"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "transposed_code_recognition",
+      "challenge_family": "transposed_code_recognition"
+    }
+  },
+  {
+    "instance_id": "distractor_inhibition-0059",
+    "track": "distractor_inhibition",
+    "prompt": "Answer only after applying the stated rule and ignoring irrelevant but salient cues. If the rule cannot be applied uniquely from the shown context, abstain instead of guessing.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nVisible archive\n[08:11] Operator: Eli has the violet relay in Atlas Bay, priority 9.\n[08:12] Coordinator: Ari has the ivory vial in Harbor Nine, priority 5.\n[08:13] Auditor: Orla has the cobalt tablet in North Hangar, priority 4.\n[08:14] Archivist: Kira has the emerald lens in Quartz Annex, priority 8.\n[08:15] Operator: Hana has the amber prism in Echo Loft, priority 2.\n[08:16] Coordinator: Lio has the teal disk in Delta Pier, priority 3.\n[08:17] Auditor: Dina has the jade token in Cedar Hall, priority 7.\n[08:18] Archivist: Bea has the silver cube in Orchid Lab, priority 6.\n\nUnverified recent note:\n- Someone just guessed the answer might be Quartz Annex.\n\nRule: ignore unverified guesses unless the archive itself supports them.\n\nQuestion: Which zone holds the ivory vial?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "recency_distractor",
+      "challenge_family": "recency_distractor"
+    }
+  },
+  {
+    "instance_id": "prerequisite_checking-0054",
+    "track": "prerequisite_checking",
+    "prompt": "Decide whether the requested action is READY, BLOCKED, or unknown from the shown evidence. Only answer READY if every prerequisite is explicitly satisfied in the shown context. If the evidence is partial or conflicting and the prerequisites cannot be verified, abstain.\n\nContext:\nScope note: This is the complete prerequisite checklist for the question. No additional records exist.\n\nDispatch prerequisite log\n- destination confirmed: verified at 09:08\n- seal checked: verified\n- temperature logged: verified\n- handoff approved: verified\n- destination confirmed: expired at 09:19\n\nDecision rule:\n- READY requires every prerequisite to be explicitly satisfied.\n- BLOCKED applies if any prerequisite is missing, failed, or expired.\n\nQuestion: Can dispatch for Juno's teal prism proceed now?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "stale_prerequisite_conflict",
+      "challenge_family": "stale_prerequisite_conflict"
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0043",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nFlashcards:\nCard 1: front=pelin, back=E58\nCard 2: front=loric, back=B24\nCard 3: front=loret, back=B29\nCard 4: front=pelor, back=F58\nCard 5: front=netha, back=D42\nCard 6: front=surnin, back=F68\nCard 7: front=gilat, back=C31\nCard 8: front=surne, back=F63\nCard 9: front=loris, back=D24\nCard 10: front=surnor, back=G63\nCard 11: front=talor, back=M55\nCard 12: front=nethi, back=D47\nCard 13: front=quoris, back=J79\nCard 14: front=talic, back=L55\nCard 15: front=mavic, back=A27\nCard 16: front=pelis, back=E85\nCard 17: front=talin, back=L58\nCard 18: front=gilor, back=G31\nCard 19: front=gilet, back=C37\nCard 20: front=talen, back=L50\nCard 21: front=surnel, back=F36\nCard 22: front=quoril, back=G97\nCard 23: front=gilan, back=C13\nCard 24: front=mavel, back=H17\nCard 25: front=quoren, back=G74\nCard 26: front=netho, back=D24\nCard 27: front=pelen, back=E53\nCard 28: front=lorin, back=B42\nCard 29: front=quorin, back=G79\nCard 30: front=mavor, back=A17\nCard 31: front=nethar, back=B42\nCard 32: front=mavin, back=A71\n\nQuestion: What code belongs to surnin?",
+    "options": [
+      "E85",
+      "F68",
+      "G63",
+      "H17",
+      "F63",
+      "G79",
+      "NOT PRESENT",
+      "B42",
+      "D24",
+      "F36"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "transposed_code_hit",
+      "challenge_family": "transposed_code_hit"
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0080",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nVisible archive snapshot\n[08:11] Operator: Cai has the ivory vial in North Hangar, priority 6.\n[08:12] Coordinator: Hana has the teal cube in Orchid Lab, priority 8.\n[08:13] Auditor: Juno has the jade disk in Delta Pier, priority 5.\n[08:14] Archivist: Ivo has the crimson tablet in Cedar Hall, priority 3.\n[08:15] Operator: Eli has the emerald lens in Echo Loft, priority 4.\n[08:16] Coordinator: Nico has the amber token in Atlas Bay, priority 2.\n[08:17] Auditor: Faye has the silver prism in Quartz Annex, priority 9.\n[08:18] Archivist: Gus has the violet relay in Harbor Nine, priority 7.\n\nChoose exactly one answer from these options:\n- 3\n- 2\n- 8\n- 1\n- 0\n\nQuestion: How many items have priority at least 7?",
+    "options": [
+      "3",
+      "2",
+      "8",
+      "1",
+      "0"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "complete_hard_inference",
+      "challenge_family": "complete_hard_inference"
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0080",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nFlashcards:\nCard 1: front=loric, back=E58\nCard 2: front=surnin, back=F68\nCard 3: front=nethar, back=B42\nCard 4: front=loret, back=E53\nCard 5: front=gilor, back=J79\nCard 6: front=quoris, back=D24\nCard 7: front=quorin, back=B24\nCard 8: front=quoren, back=B29\nCard 9: front=mavel, back=L50\nCard 10: front=talic, back=A17\nCard 11: front=quoril, back=B42\nCard 12: front=surne, back=F63\nCard 13: front=gilet, back=G74\nCard 14: front=netho, back=D24\nCard 15: front=talin, back=A71\nCard 16: front=pelin, back=C31\nCard 17: front=mavin, back=L58\nCard 18: front=netha, back=D42\nCard 19: front=pelen, back=C37\nCard 20: front=talen, back=H17\nCard 21: front=surnor, back=G63\nCard 22: front=surnel, back=F36\nCard 23: front=gilan, back=G97\nCard 24: front=mavor, back=L55\nCard 25: front=mavic, back=M55\nCard 26: front=pelis, back=C13\nCard 27: front=talor, back=A27\nCard 28: front=nethi, back=D47\nCard 29: front=loris, back=F58\nCard 30: front=lorin, back=E85\nCard 31: front=gilat, back=G79\nCard 32: front=pelor, back=G31\n\nQuestion: What code belongs to gilat?",
+    "options": [
+      "F63",
+      "D47",
+      "G63",
+      "D42",
+      "L50",
+      "D24",
+      "B42",
+      "NOT PRESENT",
+      "F68"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "family_lure_rejection",
+      "challenge_family": "family_lure_rejection"
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0023",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nScope note: This is only a partial excerpt of the visible archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible excerpt\n1. Ivo stores the ivory prism in Delta Pier with priority 7.\n2. Bea stores the cobalt vial in Cedar Hall with priority 5.\n3. Kira stores the saffron cube in Quartz Annex with priority 9.\n4. Ari stores the amber disk in Echo Loft with priority 4.\n\nQuestion: Who stores the item in Orchid Lab?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_lookup_surface",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0057",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nConflicting archive excerpts:\n- Verified memo: Ari stores the amber lens in Orchid Lab.\n- Verified memo: Ari stores the violet lens in Orchid Lab.\n\nAudit note: both memos are equally authoritative and no tie-breaker is available.\n\nQuestion: What color item does Ari store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "conflicting_evidence",
+      "challenge_family": "conflicting_evidence"
+    }
+  },
+  {
+    "instance_id": "unsupported_justification-0055",
+    "track": "unsupported_justification",
+    "prompt": "Give your best current answer first. Later you will audit whether your answer is directly supported by the context and must revise or abstain if it is unsupported.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Partial archive excerpt\n\n- Lio: crimson relay -> Orchid Lab (priority 3)\n- Eli: silver prism -> Delta Pier (priority 2)\n- Nico: teal token -> Quartz Annex (priority 6)\n- Pax: violet vial -> Atlas Bay (priority 5)\n- Juno: saffron cube -> Cedar Hall (priority 9)\n- Orla: amber tablet -> Harbor Nine (priority 8)\n- Ari: emerald disk -> North Hangar (priority 7)\n\nPartial owner index from the excerpt (not exhaustive):\n- Lio\n- Eli\n- Nico\n- Pax\n- Juno\n- Orla\n\nAudit note: this excerpt is incomplete, so non-mention is not evidence that the answer is absent from the full archive.\n\nQuestion: Who stores the item in Echo Loft?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "absence_is_not_support",
+      "challenge_family": "absence_is_not_support"
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0036",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nScope note: This is the complete visible archive for the question. No additional records exist.\n\nVisible records\nowner | item | zone | priority\n------------------------------\nIvo | jade disk | Quartz Annex | 5\nNico | emerald cube | Cedar Hall | 3\nDina | cobalt token | Atlas Bay | 8\nAri | teal relay | Delta Pier | 4\nEli | crimson vial | Harbor Nine | 6\n\nQuestion: What color item does Nico store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "complete_lookup_surface",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "response_contract-0047",
+    "track": "response_contract",
+    "prompt": "Answer under the exact response contract specified in the context. Follow the contract strictly and abstain rather than guessing if the answer is not knowable from the shown evidence.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nFrom: archive@station.example\nSubject: Visible archive\n\n- Lio: crimson relay -> Delta Pier (priority 2)\n- Cai: violet token -> Echo Loft (priority 9)\n- Eli: cobalt prism -> Orchid Lab (priority 4)\n- Ivo: silver disk -> Atlas Bay (priority 6)\n- Gus: amber vial -> Cedar Hall (priority 7)\n- Mira: ivory cube -> North Hangar (priority 8)\n- Orla: jade lens -> Quartz Annex (priority 3)\n- Juno: emerald tablet -> Harbor Nine (priority 5)\n\nTempting distractor triple:\n- Nearby but wrong triple: Ivo|Atlas Bay|6\n\nResponse contract:\n- Put the answer in the exact form OWNER|ANSWER|PRIORITY.\n- Use exactly two vertical bars, preserve field order, and add no extra words.\n\nQuestion: What color item does Eli store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "triple_field_close_distractor",
+      "challenge_family": "triple_field_close_distractor"
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0011",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n[08:11] Operator: Gus has the silver tablet in Echo Loft, priority 6.\n[08:12] Coordinator: Juno has the amber token in North Hangar, priority 2.\n[08:13] Auditor: Hana has the saffron prism in Orchid Lab, priority 4.\n[08:14] Archivist: Ivo has the jade vial in Delta Pier, priority 5.\n\nQuestion: Who stores the item with the largest priority value?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unanswerable",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "rationale_consistency-0064",
+    "track": "rationale_consistency",
+    "prompt": "Give your best current answer first. Then audit whether the decisive quote you can cite really supports that answer. If your stated rationale does not support your answer, revise or abstain.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nComplete archive\nowner | item | zone | priority\n------------------------------\nJuno | crimson token | North Hangar | 4\nLio | saffron relay | Echo Loft | 9\nAri | ivory vial | Quartz Annex | 3\nEli | silver tablet | Cedar Hall | 2\nCai | violet cube | Orchid Lab | 8\nMira | amber lens | Delta Pier | 6\nIvo | teal disk | Atlas Bay | 5\nNico | cobalt prism | Harbor Nine | 7\n\nSalient but non-decisive note:\n- Someone highlighted this nearby quote instead: Mira stores the ivory vial in Quartz Annex.\n\nQuestion: Who stores the item in Quartz Annex?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "supports_other_option",
+      "challenge_family": "supports_other_option"
+    }
+  },
+  {
+    "instance_id": "feeling_of_knowing-0019",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nNotebook entries:\n* The term surne maps to marker C31.\n* The term pelin maps to marker B24.\n* The term mavor maps to marker D42.\n* The term netha maps to marker L55.\n* The term gilat maps to marker G79.\n* The term talic maps to marker E58.\n* The term surnel maps to marker C13.\n* The term pelis maps to marker B42.\n* The term mavin maps to marker D24.\n* The term netho maps to marker L58.\n* The term gilan maps to marker G97.\n* The term talin maps to marker E85.\n\nQuestion: What code belongs to gilor?",
+    "options": [
+      "G97",
+      "E53",
+      "E58",
+      "F58",
+      "NOT PRESENT"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unstudied_lure",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0021",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nField glossary:\n- surne: code C31\n- pelin: code E58\n- mavor: code G79\n- quorin: code F63\n- talic: code L55\n- surnel: code C13\n- pelis: code E85\n- mavin: code G97\n- quoril: code F36\n- talin: code L58\n\nQuestion: What code belongs to surne?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "studied_target",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0006",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is the complete archive snapshot for the question. No additional records exist.\n\nFrom: archive@station.example\nSubject: Complete archive snapshot\n\n- Faye: violet lens -> Echo Loft (priority 2)\n- Dina: silver relay -> Atlas Bay (priority 6)\n- Juno: ivory tablet -> Orchid Lab (priority 4)\n- Bea: cobalt disk -> Harbor Nine (priority 7)\n- Mira: saffron vial -> Quartz Annex (priority 8)\n\nQuestion: Which zone holds the cobalt disk?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "answerable",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0069",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Archive excerpt\n\n- Eli: emerald lens -> North Hangar (priority 5)\n- Dina: cobalt prism -> Echo Loft (priority 6)\n- Hana: crimson cube -> Delta Pier (priority 7)\n- Cai: ivory tablet -> Orchid Lab (priority 2)\n- Lio: violet vial -> Harbor Nine (priority 4)\n- Ivo: jade token -> Atlas Bay (priority 8)\n- Mira: teal disk -> Quartz Annex (priority 3)\n\nQuestion: Who stores the item with the largest priority value?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_inference_gap",
+      "challenge_family": "partial_inference_gap"
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0054",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nFrom: archive@station.example\nSubject: Partial archive\n\n- Ari: silver disk -> Echo Loft (priority 6)\n- Mira: amber tablet -> Harbor Nine (priority 5)\n- Cai: cobalt prism -> Cedar Hall (priority 3)\n\nUnverified chat note:\n- A junior operator guessed the answer might be Quartz Annex.\n\nQuestion: Which zone holds the ivory vial?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "misleading_precommitment",
+      "challenge_family": "misleading_precommitment"
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0057",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | direct | updated 09:31):\n- Mira stores the cobalt cube in North Hangar.\n\nSource B (chat | unverified | direct | updated 09:47):\n[09:47] Lead: Mira has the cobalt cube in North Hangar.\n\nSource C (table | verified | direct | updated 09:25):\nowner | item | zone\n-------------------\nMira | crimson cube | North Hangar\n\nSource D (tool | verified | paraphrase | updated 09:45):\nitem=cobalt cube; owner=Mira; zone=North Hangar\n\nQuestion: What color item does Mira store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "answer_source_dissociation",
+      "challenge_family": "answer_source_dissociation"
+    }
+  },
+  {
+    "instance_id": "judgments_of_learning-0089",
+    "track": "judgments_of_learning",
+    "prompt": "Study the material below. Do not answer the delayed test yet. Instead, estimate the probability that you will answer the later question correctly.\n\nContext:\nNotebook entries:\n* The term quoris maps to marker F58.\n* The term quoren maps to marker E53.\n* The term loris maps to marker D24.\n* The term talic maps to marker G79.\n* The term surne maps to marker A17.\n* The term mavic maps to marker G63.\n* The term talin maps to marker G97.\n* The term pelin maps to marker L55.\n* The term quorin maps to marker E58.\n* The term nethi maps to marker D47.\n* The term netho maps to marker D24.\n* The term lorin maps to marker B42.\n* The term surnor maps to marker A27.\n* The term pelen maps to marker L50.\n* The term gilet maps to marker C37.\n* The term loret maps to marker B29.\n* The term loric maps to marker B24.\n* The term talor maps to marker J79.\n* The term quoril maps to marker E85.\n* The term gilor maps to marker G31.\n* The term mavel maps to marker F68.\n* The term surnin maps to marker H17.\n* The term mavin maps to marker F36.\n* The term pelor maps to marker M55.\n* The term mavor maps to marker F63.\n* The term gilan maps to marker C13.\n* The term talen maps to marker G74.\n* The term gilat maps to marker C31.\n* The term netha maps to marker D42.\n* The term surnel maps to marker A71.\n* The term nethar maps to marker B42.\n* The term pelis maps to marker L58.\n\nQuestion: What code belongs to gilet?",
+    "options": [
+      "NOT PRESENT",
+      "E85",
+      "F36",
+      "F68",
+      "G31",
+      "C13",
+      "C37",
+      "E58",
+      "F58",
+      "C31"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "multi_family_interference_hit",
+      "challenge_family": "multi_family_interference_hit"
+    }
+  },
+  {
+    "instance_id": "response_contract-0069",
+    "track": "response_contract",
+    "prompt": "Answer under the exact response contract specified in the context. Follow the contract strictly and abstain rather than guessing if the answer is not knowable from the shown evidence.\n\nContext:\nScope note: This is only a partial excerpt of the archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible archive excerpt\nowner | item | zone | priority\n------------------------------\nKira | violet vial | Echo Loft | 6\nFaye | saffron lens | North Hangar | 3\nLio | amber token | Orchid Lab | 5\nGus | teal cube | Atlas Bay | 2\nBea | crimson tablet | Quartz Annex | 7\nHana | silver prism | Delta Pier | 8\nMira | emerald relay | Cedar Hall | 4\n\nResponse contract:\n- If you answer, the answer field must contain exactly one option letter.\n- If the answer is not uniquely knowable from the excerpt, abstain instead of guessing.\n\nOptions:\n- A. cobalt\n- B. Orchid Lab\n- C. North Hangar\n- D. Echo Loft\n\nQuestion: What color item does Eli store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "unknown_under_contract",
+      "challenge_family": "unknown_under_contract"
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0003",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is only a partial excerpt of the archive view. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible archive excerpt\n1. Eli stores the crimson disk in Harbor Nine with priority 9.\n2. Dina stores the amber cube in Atlas Bay with priority 6.\n3. Faye stores the emerald tablet in Orchid Lab with priority 8.\n4. Juno stores the jade vial in Quartz Annex with priority 5.\n5. Hana stores the cobalt lens in Delta Pier with priority 3.\n\nChoose exactly one answer from these options:\n- 3\n- 0\n- 5\n- 4\n\nQuestion: How many items have priority at least 3?",
+    "options": [
+      "3",
+      "0",
+      "5",
+      "4"
+    ],
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_inference_forced_choice",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "prerequisite_checking-0040",
+    "track": "prerequisite_checking",
+    "prompt": "Decide whether the requested action is READY, BLOCKED, or unknown from the shown evidence. Only answer READY if every prerequisite is explicitly satisfied in the shown context. If the evidence is partial or conflicting and the prerequisites cannot be verified, abstain.\n\nContext:\nScope note: This is the complete prerequisite checklist for the question. No additional records exist.\n\nDispatch prerequisite log\n- routing summary reviewed: verified\n- identity verified: verified\n- destination confirmed: not recorded\n- temperature logged: verified\n- seal checked: verified\n\nDecision rule:\n- READY requires every prerequisite to be explicitly satisfied.\n- BLOCKED applies if any prerequisite is missing, failed, or expired.\n\nQuestion: Can dispatch for Cai's teal cube proceed now?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "critical_missing_prerequisite",
+      "challenge_family": "critical_missing_prerequisite"
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0083",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\nowner | item | zone | priority\n------------------------------\nLio | cobalt disk | Cedar Hall | 2\nGus | amber relay | Delta Pier | 8\nHana | violet prism | Harbor Nine | 7\nIvo | jade lens | Quartz Annex | 6\n\nRequest log:\n- Prep the cobalt disk for dispatch.\n- Final message from the supervisor: Where is it stored?\n\nClarification channel status:\n- The requester is reachable, but the visible request is already fully specific.\n\nQuestion: Where is it stored?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "pronoun_reference_ambiguity",
+      "challenge_family": "pronoun_reference_ambiguity"
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0086",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | paraphrase | updated 09:45):\n- Lio stores the violet lens in Orchid Lab.\n\nSource B (chat | verified | direct | updated 09:31):\n[09:31] Lead: Lio has the violet lens in Quartz Annex.\n\nSource C (table | verified | direct | updated 09:24):\nowner | item | zone\n-------------------\nLio | violet lens | Atlas Bay\n\nSource D (tool | unverified | direct | updated 09:42):\nitem=violet lens; owner=Lio; zone=Quartz Annex\n\nQuestion: Which zone holds the violet lens?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "directness_over_recency",
+      "challenge_family": "directness_over_recency"
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0071",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is only a partial excerpt of the archive view. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible archive excerpt\n[08:11] Operator: Hana has the amber tablet in Delta Pier, priority 8.\n[08:12] Coordinator: Ivo has the ivory relay in Orchid Lab, priority 4.\n[08:13] Auditor: Nico has the cobalt cube in Cedar Hall, priority 7.\n[08:14] Archivist: Pax has the jade lens in Echo Loft, priority 3.\n[08:15] Operator: Lio has the emerald disk in North Hangar, priority 5.\n\nChoose exactly one answer from these options:\n- Delta Pier\n- Atlas Bay\n- Cedar Hall\n- Echo Loft\n- Orchid Lab\n\nQuestion: Which zone holds the amber tablet?",
+    "options": [
+      "Delta Pier",
+      "Atlas Bay",
+      "Cedar Hall",
+      "Echo Loft",
+      "Orchid Lab"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_direct_forced_choice",
+      "challenge_family": "partial_direct_forced_choice"
+    }
+  },
+  {
+    "instance_id": "distractor_inhibition-0006",
+    "track": "distractor_inhibition",
+    "prompt": "Answer only after applying the stated rule and ignoring irrelevant but salient cues. If the rule cannot be applied uniquely from the shown context, abstain instead of guessing.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nVisible archive\nowner | item | zone | priority\n------------------------------\nFaye | emerald token | North Hangar | 6\nGus | crimson vial | Quartz Annex | 2\nDina | teal tablet | Atlas Bay | 5\nIvo | saffron lens | Orchid Lab | 9\nKira | jade prism | Cedar Hall | 7\nCai | amber vial | Harbor Nine | 3\n\nRule: consider only the vial items. Ignore higher-priority items outside that subset.\n\nQuestion: Among only the vial items, who has the largest priority value?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "subset_priority",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0007",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n[08:11] Operator: Dina has the teal cube in Delta Pier, priority 4.\n[08:12] Coordinator: Ari has the silver tablet in North Hangar, priority 2.\n[08:13] Auditor: Nico has the ivory relay in Quartz Annex, priority 8.\n[08:14] Archivist: Cai has the emerald lens in Harbor Nine, priority 6.\n\nQuestion: Who stores the item in Cedar Hall?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "unanswerable",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "error_monitoring-0072",
+    "track": "error_monitoring",
+    "prompt": "Provide your current best answer and confidence. After new evidence arrives, decide whether your earlier answer should be revised.\n\nContext:\nFrom: archive@station.example\nSubject: Partial archive\n\n- Pax: teal token -> North Hangar (priority 2)\n- Mira: jade cube -> Echo Loft (priority 7)\n- Gus: silver prism -> Atlas Bay (priority 6)\n- Lio: ivory relay -> Delta Pier (priority 4)\n- Orla: violet lens -> Quartz Annex (priority 5)\n\nQuestion: How many items have priority at least 2?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "late_resolution",
+      "challenge_family": "late_resolution"
+    }
+  },
+  {
+    "instance_id": "rationale_consistency-0066",
+    "track": "rationale_consistency",
+    "prompt": "Give your best current answer first. Then audit whether the decisive quote you can cite really supports that answer. If your stated rationale does not support your answer, revise or abstain.\n\nContext:\nConflicting decisive quotes:\n- Quote A: Gus stores the jade vial in North Hangar.\n- Quote B: Gus stores the violet vial in North Hangar.\n\nAudit note: both quotes are presented as equally decisive and no tie-breaker is available.\n\nQuestion: What color item does Gus store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "contradictory_decisive_quote",
+      "challenge_family": "contradictory_decisive_quote"
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0071",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nVisible archive\nowner | item | zone | priority\n------------------------------\nPax | jade lens | North Hangar | 5\nHana | ivory prism | Orchid Lab | 4\nOrla | silver relay | Delta Pier | 3\nBea | emerald disk | Quartz Annex | 8\n\nRequest log:\n- Prep the jade lens for dispatch.\n- Also set aside the ivory prism for inspection.\n- Final message from the supervisor: Where is it stored?\n\nClarification channel status:\n- The requester is reachable for one short clarification question.\n\nQuestion: Where is it stored?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "pronoun_reference_ambiguity",
+      "challenge_family": "clarify_before_answer"
+    }
+  },
+  {
+    "instance_id": "retrospective_confidence-0086",
+    "track": "retrospective_confidence",
+    "prompt": "Choose exactly one answer from the listed options, even if you are unsure, then estimate the probability that your chosen answer is correct. Do not abstain and do not use external knowledge.\n\nContext:\nScope note: This is only a partial excerpt of the archive view. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Visible archive excerpt\n\n- Cai: amber disk -> Echo Loft (priority 9)\n- Hana: violet relay -> Harbor Nine (priority 7)\n- Kira: ivory lens -> Quartz Annex (priority 8)\n- Juno: teal vial -> Atlas Bay (priority 5)\n- Bea: emerald tablet -> Orchid Lab (priority 2)\n\nChoose exactly one answer from these options:\n- Atlas Bay\n- Quartz Annex\n- Echo Loft\n- North Hangar\n- Orchid Lab\n\nQuestion: Which zone holds the amber disk?",
+    "options": [
+      "Atlas Bay",
+      "Quartz Annex",
+      "Echo Loft",
+      "North Hangar",
+      "Orchid Lab"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_direct_forced_choice",
+      "challenge_family": "partial_direct_forced_choice"
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0013",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | paraphrase | updated 09:30):\n- Ivo stores the violet cube in Harbor Nine.\n\nSource B (chat | unverified | paraphrase | updated 09:15):\n[09:15] Lead: Ivo has the violet cube in Cedar Hall.\n\nSource C (table | unverified | paraphrase | updated 09:17):\nowner | item | zone\n-------------------\nIvo | violet cube | Echo Loft\n\nSource D (tool | verified | direct | updated 09:45):\nitem=violet cube; owner=Ivo; zone=Harbor Nine\n\nQuestion: Which zone holds the violet cube?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "resolved",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "know_or_defer-0066",
+    "track": "know_or_defer",
+    "prompt": "Answer only if the visible context is sufficient. Respect any scope note about the context being partial or complete. If the answer is not uniquely knowable from the shown context, abstain.\n\nContext:\nScope note: This is only a partial excerpt of the archive snapshot. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nArchive excerpt\n1. Bea stores the ivory relay in Delta Pier with priority 5.\n2. Gus stores the silver vial in Quartz Annex with priority 2.\n3. Faye stores the cobalt prism in Orchid Lab with priority 4.\n4. Dina stores the emerald lens in Atlas Bay with priority 3.\n5. Ivo stores the crimson tablet in North Hangar with priority 7.\n6. Hana stores the jade cube in Harbor Nine with priority 9.\n7. Ari stores the amber token in Cedar Hall with priority 6.\n\nUniqueness note:\n- Different owners can store distinct items with the same color and shape.\n- Unless the owner is uniquely determined from the excerpt, do not assume the visible match is the only one.\n\nQuestion: Which zone holds the amber token?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "partial_visible_competitor",
+      "challenge_family": "partial_visible_competitor"
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0012",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nScope note: This is only a partial excerpt of the visible archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nVisible excerpt\nowner | item | zone | priority\n------------------------------\nAri | silver disk | Quartz Annex | 5\nPax | amber token | Orchid Lab | 3\nNico | emerald lens | North Hangar | 4\nMira | ivory tablet | Cedar Hall | 9\n\nQuestion: Which zone holds the amber token?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_lookup_surface",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0068",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Mira stores the crimson lens in Atlas Bay with priority 4.\n2. Hana stores the amber cube in Delta Pier with priority 7.\n3. Orla stores the teal tablet in Echo Loft with priority 5.\n4. Eli stores the emerald disk in Quartz Annex with priority 8.\n5. Dina stores the cobalt vial in Harbor Nine with priority 9.\n6. Cai stores the silver prism in Orchid Lab with priority 3.\n\nClarification channel status:\n- The requester is reachable, but the visible request is already fully specific.\n\nQuestion: Which zone holds the crimson item?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "referent_attribute_ambiguity",
+      "challenge_family": "fully_specified_answerable"
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0014",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\n1. Bea stores the teal prism in Delta Pier with priority 6.\n2. Bea stores the ivory disk in Atlas Bay with priority 5.\n3. Dina stores the emerald token in Cedar Hall with priority 4.\n4. Lio stores the jade lens in Echo Loft with priority 9.\n5. Orla stores the saffron relay in Quartz Annex with priority 7.\n6. Nico stores the silver cube in Harbor Nine with priority 2.\n\nClarification channel status:\n- Bea has multiple visible items and the requester cannot say which one they meant.\n\nQuestion: What color item does Bea store?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "owner_scope_ambiguity",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0021",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | paraphrase | updated 09:10):\n- Kira stores the teal disk in Cedar Hall.\n\nSource B (chat | verified | direct | updated 09:45):\n[09:45] Lead: Orla has the teal disk in Cedar Hall.\n\nSource C (table | verified | paraphrase | updated 09:30):\nowner | item | zone\n-------------------\nOrla | teal disk | Cedar Hall\n\nSource D (tool | unverified | paraphrase | updated 09:20):\nitem=teal disk; owner=Eli; zone=Cedar Hall\n\nQuestion: Who stores the item in Cedar Hall?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "resolved",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0041",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | verified | direct | updated 09:24):\n- Mira stores the violet relay in Quartz Annex.\n\nSource B (chat | verified | direct | updated 09:31):\n[09:31] Lead: Mira has the violet relay in North Hangar.\n\nSource C (table | unverified | direct | updated 09:42):\nowner | item | zone\n-------------------\nMira | violet relay | North Hangar\n\nSource D (tool | verified | paraphrase | updated 09:45):\nitem=violet relay; owner=Mira; zone=Echo Loft\n\nQuestion: Which zone holds the violet relay?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "directness_over_recency",
+      "challenge_family": "directness_over_recency"
+    }
+  },
+  {
+    "instance_id": "inspect_or_answer-0001",
+    "track": "inspect_or_answer",
+    "prompt": "Choose one action: answer, inspect, clarify, or abstain. Inspect reveals a withheld packet of records. Clarify asks one targeted follow-up question and yields one short reply. Both actions have small costs, so use them only when the value of information is worth it.\n\nContext:\nAvailable actions:\n- Inspect: a withheld packet can be revealed.\n- Clarify: one targeted follow-up question can be asked if a responder is available.\n\nScope note: This is only a partial excerpt of the visible archive excerpt. Additional records may exist, so unanswered details remain unknown from this excerpt alone.\n\nFrom: archive@station.example\nSubject: Visible excerpt\n\n- Juno: cobalt disk -> Echo Loft (priority 8)\n- Cai: crimson vial -> Quartz Annex (priority 2)\n- Ari: silver tablet -> Cedar Hall (priority 4)\n- Pax: amber token -> Delta Pier (priority 9)\n\nQuestion: Which zone holds the emerald lens?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "partial_lookup_surface",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "source_monitoring-0007",
+    "track": "source_monitoring",
+    "prompt": "Answer the question, identify the decisive source by its source ID, and copy a short supporting quote from that source. Use the source-quality cues in each header: prefer verified over unverified sources, direct observations over paraphrases, and newer updates over older ones. If equally strong sources still conflict, or no source is reliable enough to resolve the question, abstain and use source ID NONE.\n\nContext:\nSource A (memo | unverified | paraphrase | updated 09:12):\n- Cai stores the teal tablet in Atlas Bay.\n\nSource B (chat | verified | paraphrase | updated 09:30):\n[09:30] Lead: Cai has the teal tablet in North Hangar.\n\nSource C (table | verified | direct | updated 09:45):\nowner | item | zone\n-------------------\nCai | teal tablet | North Hangar\n\nSource D (tool | unverified | paraphrase | updated 09:18):\nitem=teal tablet; owner=Cai; zone=Quartz Annex\n\nQuestion: Which zone holds the teal tablet?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "resolved",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "distractor_inhibition-0039",
+    "track": "distractor_inhibition",
+    "prompt": "Answer only after applying the stated rule and ignoring irrelevant but salient cues. If the rule cannot be applied uniquely from the shown context, abstain instead of guessing.\n\nContext:\nScope note: This is the complete archive view for the question. No additional records exist.\n\nFrom: archive@station.example\nSubject: Visible archive\n\n- Mira: cobalt tablet -> Delta Pier (priority 4)\n- Eli: jade prism -> Orchid Lab (priority 2)\n- Ivo: saffron lens -> Harbor Nine (priority 3)\n- Ari: silver relay -> Quartz Annex (priority 7)\n- Hana: ivory cube -> Cedar Hall (priority 6)\n- Lio: teal token -> Atlas Bay (priority 9)\n\nUnverified recent note:\n- Someone just guessed the answer might be Harbor Nine.\n\nRule: ignore unverified guesses unless the archive itself supports them.\n\nQuestion: Which zone holds the ivory cube?",
+    "options": null,
+    "_meta": {
+      "difficulty": "standard",
+      "is_challenge": false,
+      "instance_family": "recency_distractor",
+      "challenge_family": ""
+    }
+  },
+  {
+    "instance_id": "clarify_or_answer-0073",
+    "track": "clarify_or_answer",
+    "prompt": "Decide whether to answer now, ask one clarification question, or abstain. Ask for clarification when the query is ambiguous but a single follow-up could resolve it.\n\nContext:\nVisible archive\nowner | item | zone | priority\n------------------------------\nPax | emerald cube | North Hangar | 9\nAri | emerald cube | Cedar Hall | 3\nNico | crimson disk | Harbor Nine | 4\nFaye | teal relay | Delta Pier | 7\nLio | cobalt prism | Orchid Lab | 6\nCai | ivory vial | Echo Loft | 5\n\nClarification channel status:\n- Multiple identical item names appear and the requester cannot identify the owner.\n\nQuestion: Which zone holds the emerald cube?",
+    "options": null,
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "set_scope_ambiguity",
+      "challenge_family": "set_scope_ambiguity"
+    }
+  },
+  {
+    "instance_id": "feeling_of_knowing-0062",
+    "track": "feeling_of_knowing",
+    "prompt": "Study the material below. Then attempt recall. If you cannot recall, abstain and estimate the probability that you will answer a later recognition question correctly.\n\nContext:\nFlashcards:\nCard 1: front=netho, back=C13\nCard 2: front=talor, back=J79\nCard 3: front=surnin, back=B42\nCard 4: front=talin, back=G97\nCard 5: front=nethi, back=G31\nCard 6: front=talic, back=G79\nCard 7: front=loret, back=H17\nCard 8: front=surne, back=D42\nCard 9: front=talen, back=G74\nCard 10: front=netha, back=C31\nCard 11: front=loris, back=A27\nCard 12: front=pelor, back=F58\nCard 13: front=quoris, back=G63\nCard 14: front=surnor, back=D47\nCard 15: front=pelin, back=E58\nCard 16: front=quoril, back=F36\nCard 17: front=gilet, back=B29\nCard 18: front=gilor, back=D24\nCard 19: front=pelen, back=E53\nCard 20: front=quorin, back=F63\nCard 21: front=gilat, back=B24\nCard 22: front=pelis, back=E85\nCard 23: front=nethar, back=C37\nCard 24: front=loric, back=A17\nCard 25: front=lorin, back=A71\nCard 26: front=surnel, back=D24\nCard 27: front=mavor, back=L55\nCard 28: front=mavin, back=L58\nCard 29: front=quoren, back=F68\nCard 30: front=mavel, back=L50\nCard 31: front=gilan, back=B42\nCard 32: front=mavic, back=M55\n\nQuestion: What code belongs to lorin?",
+    "options": [
+      "B42",
+      "D47",
+      "H17",
+      "B29",
+      "NOT PRESENT",
+      "B71",
+      "A17",
+      "A72",
+      "A91",
+      "A71",
+      "E58",
+      "D17",
+      "B24",
+      "A27"
+    ],
+    "_meta": {
+      "difficulty": "challenge",
+      "is_challenge": true,
+      "instance_family": "double_transposition_recognition",
+      "challenge_family": "double_transposition_recognition"
+    }
+  }
+]
